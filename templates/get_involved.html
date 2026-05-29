@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="page-banner">
+    <h1>Get Involved</h1>
+</section>
+
+<section class="volunteer-section">
+
+    <form method="POST" class="volunteer-form">
+
+        <input type="text"
+               name="name"
+               placeholder="Your Name"
+               required>
+
+        <input type="email"
+               name="email"
+               placeholder="Your Email"
+               required>
+
+        <textarea name="interest"
+                  placeholder="How would you like to help?"
+                  required></textarea>
+
+        <button type="submit">
+            Become a Volunteer
+        </button>
+
+    </form>
+
+</section>
+
+{% endblock %}

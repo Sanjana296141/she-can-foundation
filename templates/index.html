@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <h1>
+            Empowering Women,
+            <span>Enriching Lives</span>
+        </h1>
+
+        <p>
+            Building confidence, leadership,
+            education, and opportunities for women everywhere.
+        </p>
+
+        <a href="{{ url_for('get_involved') }}" class="btn">
+            Join Our Mission
+        </a>
+
+        <a href="{{ url_for('donate') }}" class="btn donate-btn">
+            Donate 
+        </a>
+
+    </div>
+
+</section>
+
+<section class="home-about">
+
+    <div class="home-about-text">
+
+        <h2>Who We Are</h2>
+
+        <p>
+            She Can Foundation is a non-profit organization
+            helping women through mentorship, education,
+            leadership training, and skill development programs.
+        </p>
+
+    </div>
+
+</section>
+
+{% endblock %}

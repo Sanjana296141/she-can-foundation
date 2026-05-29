@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>She Can Foundation</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans&display=swap" rel="stylesheet">
+
+    <script defer src="{{ url_for('static', filename='js/script.js') }}"></script>
+</head>
+
+<body>
+
+<nav id="navbar">
+
+    <div class="logo fade-up">
+        She Can Foundation
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">
+
+        ☰
+
+    </div>
+
+    <ul id="nav-links">
+
+        <li>
+            <a href="{{ url_for('home') }}">Home</a>
+        </li>
+
+        <li>
+            <a href="{{ url_for('about') }}">About</a>
+        </li>
+
+        <li>
+            <a href="{{ url_for('programs') }}">Programs</a>
+        </li>
+
+    </ul>
+
+</nav>
+{% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+        {% for category, message in messages %}
+            <div class="flash {{ category }}">
+                {{ message }}
+            </div>
+        {% endfor %}
+    {% endif %}
+{% endwith %}
+
+<main>
+
+    {% block content %}
+    {% endblock %}
+
+</main>
+
+<footer>
+
+    <h3>Connect With Us</h3>
+
+    <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">LinkedIn</a>
+    </div>
+
+    <form action="/newsletter" method="POST" class="newsletter">
+
+        <input type="email"
+               name="email"
+               placeholder="Enter your email"
+               required>
+
+        <button type="submit">
+            Subscribe
+        </button>
+
+    </form>
+
+    <p>© 2026 She Can Foundation</p>
+
+</footer>
+
+</body>
+</html>

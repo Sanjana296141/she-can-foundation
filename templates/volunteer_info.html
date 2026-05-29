@@ -1,0 +1,91 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<section class="page-banner">
+
+    <h1>Become A Volunteer</h1>
+
+</section>
+
+<section class="about-section">
+
+    <h2>About She Can Foundation</h2>
+
+    <p>
+        She Can Foundation is dedicated to empowering women
+        through education, mentorship, leadership programs,
+        and skill development initiatives.
+    </p>
+
+    <p>
+        Our mission is to create opportunities for women
+        to become financially independent, confident,
+        and strong leaders in society.
+    </p>
+
+</section>
+
+<section class="programs-grid">
+
+    <div class="program-card">
+
+        <h2>Teaching & Mentorship</h2>
+
+        <p>
+            Help women and girls by teaching digital,
+            communication, or professional skills.
+        </p>
+
+    </div>
+
+    <div class="program-card">
+
+        <h2>Event Management</h2>
+
+        <p>
+            Assist in organizing NGO events,
+            workshops, and awareness campaigns.
+        </p>
+
+    </div>
+
+    <div class="program-card">
+
+        <h2>Social Media Support</h2>
+
+        <p>
+            Spread awareness through Instagram,
+            Facebook, LinkedIn, and online campaigns.
+        </p>
+
+    </div>
+
+    <div class="program-card">
+
+        <h2>Community Outreach</h2>
+
+        <p>
+            Connect with local communities and help
+            women access educational opportunities.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="cta">
+
+    <h2>Together We Can Create Change</h2>
+
+    <p>
+        Thank you for choosing to become part of our mission.
+    </p>
+
+    <a href="{{ url_for('home') }}" class="btn">
+        Back To Home
+    </a>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,177 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+
+<section class="about-hero">
+
+    <div class="about-overlay">
+
+        <h1 class="fade-up">
+            About Us
+        </h1>
+
+        <p class="fade-up">
+            Empowering women through education,
+            leadership, and opportunity.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- STORY SECTION -->
+
+<section class="story-section fade-up">
+
+    <div class="story-image">
+
+        <img src="{{ url_for('static', filename='images/story.jpg') }}" alt="Story">
+
+    </div>
+
+    <div class="story-content">
+
+        <h2>
+            How It Started
+        </h2>
+
+        <p>
+            She Can Foundation was created with one mission —
+            helping women discover their strength, confidence,
+            and independence through education and skill development.
+
+            We believe every woman deserves equal opportunities,
+            regardless of background or circumstances.
+
+            Through mentorship, workshops, and community support,
+            we aim to create meaningful change across communities.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- IMPACT SECTION -->
+
+<section class="impact-section fade-up">
+
+    <h2>Our Impact</h2>
+
+    <div class="impact-grid">
+
+        <div class="impact-card">
+
+            <h1 class="counter" data-target="5000">0</h1>
+
+            <p>Women Empowered</p>
+
+        </div>
+
+        <div class="impact-card">
+
+            <h1 class="counter" data-target="120">0</h1>
+
+            <p>Workshops Conducted</p>
+
+        </div>
+
+        <div class="impact-card">
+
+            <h1>{{ volunteer_count }}</h1>
+
+            <p>Volunteers Joined</p>
+
+        </div>
+
+        <div class="impact-card">
+
+            <h1 class="counter" data-target="40">0</h1>
+
+            <p>Cities Reached</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TEAM SECTION -->
+
+<section class="team-section fade-up">
+
+    <h2>
+        Meet Our Team
+    </h2>
+
+    <div class="team-grid">
+
+        <div class="team-card">
+
+            <img src="{{ url_for('static', filename='images/team1.jpg') }}" alt="Founder">
+
+            <h3>Priya Sharma</h3>
+
+            <p>Founder</p>
+
+        </div>
+
+        <div class="team-card">
+
+            <img src="{{ url_for('static', filename='images/team2.jpg') }}" alt="Manager">
+
+            <h3>Ananya Verma</h3>
+
+            <p>Program Manager</p>
+
+        </div>
+
+        <div class="team-card">
+
+            <img src="{{ url_for('static', filename='images/team3.jpg') }}" alt="Coordinator">
+
+            <h3>Sneha Kapoor</h3>
+
+            <p>Volunteer Coordinator</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section class="contact-section fade-up">
+
+    <div class="contact-left">
+
+        <h2>
+            Get In Touch
+        </h2>
+
+        <p>
+            email: president@shecanfoundation.org
+        </p>
+
+        <p>
+            Contact: +91 8283841830
+        </p>
+
+    </div>
+
+    <div class="contact-right">
+
+        <img src="{{ url_for('static', filename='images/logo.png') }}"
+        class="animated-logo">
+
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,209 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<!-- DONATE HERO -->
+
+<section class="donate-hero">
+
+    <div class="donate-overlay">
+
+        <h1 class="fade-up">
+            Educate Her.
+            Empower Her.
+        </h1>
+
+        <p class="fade-up">
+            Your support can change a girl's future forever.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- IMAGE STORIES -->
+
+<section class="donate-gallery fade-up">
+
+    <div class="gallery-card">
+
+        <img src="{{ url_for('static', filename='images/donate1.jpg') }}">
+
+    </div>
+
+    <div class="gallery-card">
+
+        <img src="{{ url_for('static', filename='images/donate2.jpg') }}">
+
+    </div>
+
+    <div class="gallery-card">
+
+        <img src="{{ url_for('static', filename='images/donate3.jpg') }}">
+
+    </div>
+
+</section>
+
+
+<!-- STORY SECTION -->
+
+<section class="donate-story fade-up">
+
+    <h2>
+        Why Your Donation Matters
+    </h2>
+
+    <p>
+        Millions of girls still struggle to access proper education,
+        mentorship, and basic opportunities.
+
+        Many are forced to leave school early because of financial
+        challenges and lack of support.
+
+        She Can Foundation works to provide education,
+        skill development workshops, leadership programs,
+        and safe learning spaces for women and girls.
+
+        Your donation helps create opportunities,
+        confidence, and brighter futures.
+    </p>
+
+</section>
+
+
+<!-- IMPACT CARDS -->
+
+<section class="donate-impact fade-up">
+
+    <div class="donate-box">
+
+        <h3>₹500</h3>
+
+        <p>
+            Helps provide learning materials
+            for one student.
+        </p>
+
+    </div>
+
+    <div class="donate-box">
+
+        <h3>₹1000</h3>
+
+        <p>
+            Supports skill development workshops
+            for girls.
+        </p>
+
+    </div>
+
+    <div class="donate-box">
+
+        <h3>₹2500</h3>
+
+        <p>
+            Helps fund mentorship and education programs.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SLOGANS -->
+
+<section class="slogan-section fade-up">
+
+    <h2>
+        "When you educate a girl,
+        you empower a generation."
+    </h2>
+
+    <h3>
+        "Small support today.
+        Big dreams tomorrow."
+    </h3>
+
+</section>
+
+
+<!-- PAYMENT SECTION -->
+
+<section class="donation-form-section">
+
+    <div class="donation-box">
+
+        <h2>Secure Donation</h2>
+
+        <form>
+
+            <div class="amount-grid">
+
+                <button type="button" class="amount-btn">₹500</button>
+
+                <button type="button" class="amount-btn">₹1000</button>
+
+                <button type="button" class="amount-btn">₹2500</button>
+
+                <button type="button" class="amount-btn">₹5000</button>
+
+            </div>
+
+            <input type="text" placeholder="Custom Donation Amount">
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Email Address">
+
+            <input type="text" placeholder="Phone Number">
+
+            <textarea placeholder="Why do you want to support girls education?"></textarea>
+
+            <button class="pay-btn">
+                Donate Securely
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+<div class="payment-grid">
+
+        <div class="payment-card">
+
+            <h3>UPI</h3>
+
+            <p>
+                shecanfoundation@upi
+            </p>
+
+        </div>
+
+        <div class="payment-card">
+
+            <h3>Bank Transfer</h3>
+
+            <p>
+                She Can Foundation
+                <br>
+                A/C: 456789XXXX
+            </p>
+
+        </div>
+
+        <div class="payment-card">
+
+            <h3>Card Payment</h3>
+
+            <p>
+                Visa, MasterCard,
+                RuPay Supported
+            </p>
+
+        </div>
+
+
+{% endblock %}
